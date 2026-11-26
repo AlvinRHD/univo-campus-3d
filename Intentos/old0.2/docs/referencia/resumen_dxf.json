@@ -1,0 +1,122 @@
+{
+  "fuente": "campus_referencia_limpio.dxf (suministrado por el usuario; limpieza realizada fuera de este proyecto)",
+  "version_dxf": "AC1024",
+  "insunits": 6,
+  "total_entidades": 1033,
+  "capas": 29,
+  "tipos": {
+    "CIRCLE": 51,
+    "LWPOLYLINE": 410,
+    "LINE": 523,
+    "ARC": 27,
+    "TEXT": 22
+  },
+  "recentrado": "El archivo DXF ya viene recentrado respecto de coordenadas originales. La transformacion es X_glb=X_dxf, Z_glb=-Y_dxf, Y_glb=0. En Blender se importa como plano XY.",
+  "categorias": {
+    "Linderos": {
+      "capas": [
+        "LINDERO",
+        "MOJONES"
+      ],
+      "color": "#d45b54",
+      "polilineas": 83
+    },
+    "Estructuras": {
+      "capas": [
+        "0-CISTERNA",
+        "0-ESTRUCTURAS",
+        "0_ESQ EDF",
+        "0_OTRAS ESTRUCTURAS"
+      ],
+      "color": "#3276a8",
+      "polilineas": 204
+    },
+    "Muros": {
+      "capas": [
+        "0 cerco",
+        "0-CERCO LR",
+        "0-MUROS",
+        "0-TAPIAL"
+      ],
+      "color": "#59666e",
+      "polilineas": 113
+    },
+    "Caminos": {
+      "capas": [
+        "0 eje calle",
+        "0-ACERA",
+        "0-CALLE LR",
+        "0-EJE DE CALLE",
+        "0_ACERA",
+        "0_EJE DE CALLE",
+        "0_HOMBROS",
+        "0_ORILLA DE CALLE",
+        "0_PASO PEATONAL",
+        "0_VADEN",
+        "CALLE"
+      ],
+      "color": "#ac816a",
+      "polilineas": 384
+    },
+    "Parqueos": {
+      "capas": [
+        "0-PARQUEOS"
+      ],
+      "color": "#e7a14d",
+      "polilineas": 83
+    },
+    "Jardineras": {
+      "capas": [
+        "0-JARDINERA",
+        "VEGETACION"
+      ],
+      "color": "#489c67",
+      "polilineas": 20
+    },
+    "Canaletas": {
+      "capas": [
+        "0_CANALETAS"
+      ],
+      "color": "#59aeb7",
+      "polilineas": 119
+    }
+  },
+  "omitidos": {
+    "0-DESCRIPCIONES": 3,
+    "0-TEXTOS": 2
+  },
+  "extensiones_x_y": {
+    "min_x": -166.5061578323366,
+    "max_x": 278.89040000003297,
+    "min_y": -97.83069999999134,
+    "max_y": 255.18537891167216
+  },
+  "conteo_por_capa": {
+    "MOJONES": 79,
+    "LINDERO": 4,
+    "0-TAPIAL": 4,
+    "0-JARDINERA": 20,
+    "0-MUROS": 92,
+    "0_ACERA": 78,
+    "0-CERCO LR": 7,
+    "0-CALLE LR": 17,
+    "0-ACERA": 29,
+    "0-EJE DE CALLE": 7,
+    "0_VADEN": 32,
+    "0_OTRAS ESTRUCTURAS": 148,
+    "0_PASO PEATONAL": 81,
+    "0_CANALETAS": 119,
+    "0_ORILLA DE CALLE": 66,
+    "0_HOMBROS": 38,
+    "0_EJE DE CALLE": 14,
+    "0_ESQ EDF": 17,
+    "0 eje calle": 21,
+    "0 cerco": 10,
+    "0-PARQUEOS": 83,
+    "0-CISTERNA": 7,
+    "0-ESTRUCTURAS": 32,
+    "0-DESCRIPCIONES": 14,
+    "CALLE": 1,
+    "0-TEXTOS": 13
+  }
+}

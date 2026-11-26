@@ -1,0 +1,23 @@
+{
+  "base": "editado.blend (transformaciones de objetos) + Zona A v0.5 (geometría)",
+  "objetos_blend_revisados": 508,
+  "objetos_modelo": 607,
+  "objetos_nuevos": 166,
+  "ubicacion_algunas_zonas": {
+    "fuente": [
+      45.0,
+      0.0,
+      41.0
+    ],
+    "banos_cafetin": [
+      -54.52,
+      0.0,
+      98.74
+    ]
+  },
+  "limitaciones": [
+    "No se ejecutó Blender; modelo exportado GLB editable al importar en Blender",
+    "No se han medido altitudes definitivas",
+    "Los rótulos importados GLB son mallas; recrear como texto con Blender para editar"
+  ]
+}

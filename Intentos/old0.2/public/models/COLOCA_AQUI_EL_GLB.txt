@@ -1,0 +1,9 @@
+En la fase de Blender, exporta el campus real a:
+public/models/campus_univo.glb
+
+Luego modifica src/config.js:
+- USE_REAL_MODEL = true
+- realBuildings con id, objectName, name, type y description verificados.
+- objectName debe coincidir exactamente con el nombre del objeto en Blender.
+
+NO conviertas el DWG directamente a GLB: primero interpreta la planta y modela en Blender.
