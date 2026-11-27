@@ -1,0 +1,96 @@
+[
+  {
+    "variant": "original",
+    "loaded": true,
+    "status": "¡Campus listo!",
+    "loadMs": 4389,
+    "options": 84,
+    "resetWorked": true,
+    "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "samples": [
+      {
+        "id": "overview",
+        "seconds": 3.0590999999996273,
+        "frames": 32,
+        "fps": 10.460592984866103,
+        "calls": 382816,
+        "drawCallsPerFrame": 11963,
+        "modalVisible": false
+      },
+      {
+        "id": "area-de-pisina",
+        "seconds": 3.0025999999996276,
+        "frames": 119,
+        "fps": 39.63231865716871,
+        "calls": 373898,
+        "drawCallsPerFrame": 3142,
+        "modalVisible": true
+      },
+      {
+        "id": "auditorium-auditorio-principal",
+        "seconds": 3.089300000000745,
+        "frames": 50,
+        "fps": 16.184896254811104,
+        "calls": 368600,
+        "drawCallsPerFrame": 7372,
+        "modalVisible": true
+      },
+      {
+        "id": "aula-10",
+        "seconds": 3.0270999999996273,
+        "frames": 84,
+        "fps": 27.749331042915774,
+        "calls": 350280,
+        "drawCallsPerFrame": 4170,
+        "modalVisible": true
+      }
+    ]
+  },
+  {
+    "variant": "candidate",
+    "loaded": true,
+    "status": "¡Campus listo!",
+    "loadMs": 5724,
+    "options": 84,
+    "resetWorked": true,
+    "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "samples": [
+      {
+        "id": "overview",
+        "seconds": 3.0057999999998137,
+        "frames": 45,
+        "fps": 14.9710559584812,
+        "calls": 373815,
+        "drawCallsPerFrame": 8307,
+        "modalVisible": false
+      },
+      {
+        "id": "area-de-pisina",
+        "seconds": 3.0002999999998137,
+        "frames": 173,
+        "fps": 57.66090057661258,
+        "calls": 340118,
+        "drawCallsPerFrame": 1966,
+        "modalVisible": true
+      },
+      {
+        "id": "auditorium-auditorio-principal",
+        "seconds": 3.0509000000003725,
+        "frames": 72,
+        "fps": 23.59959356255243,
+        "calls": 363744,
+        "drawCallsPerFrame": 5052,
+        "modalVisible": true
+      },
+      {
+        "id": "aula-10",
+        "seconds": 3.056199999999255,
+        "frames": 113,
+        "fps": 36.974020024876495,
+        "calls": 335158,
+        "drawCallsPerFrame": 2966,
+        "modalVisible": true
+      }
+    ]
+  }
+]

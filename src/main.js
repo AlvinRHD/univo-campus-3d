@@ -6,6 +6,10 @@ import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 let scene, camera, renderer, controls;
 let campusModel = null;
 let sunLight = null;
+
+// Ajustes sencillos de rendimiento. Se pueden cambiar más adelante.
+const ENABLE_SHADOWS = false;
+const MAX_PIXEL_RATIO = 1.5;
 let locationsData = [];
 let currentLocation = null;
 let initialView = {
@@ -19,11 +23,19 @@ let highlightMarker = null;
 // Animación de cámara
 let isTransitioning = false;
 let transitionStartTime = 0;
-const transitionDuration = 1200; // ms
+let transitionDuration = 1600; // se ajusta según la distancia
 let startCamPos = new THREE.Vector3();
 let targetCamPos = new THREE.Vector3();
 let startControlsTarget = new THREE.Vector3();
 let endControlsTarget = new THREE.Vector3();
+
+function startCameraTransition() {
+  const distance = startCamPos.distanceTo(targetCamPos);
+  transitionDuration = THREE.MathUtils.clamp(distance * 7, 1250, 2400);
+  transitionStartTime = performance.now();
+  isTransitioning = true;
+  controls.enabled = false;
+}
 
 // Modo Calibrador / Editor
 let isEditorOpen = false;
@@ -37,6 +49,7 @@ const loaderOverlay = document.getElementById('loader');
 const loaderProgress = document.getElementById('loader-progress');
 const loaderStatus = document.getElementById('loader-status');
 const locationSelect = document.getElementById('location-select');
+const locationSearch = document.getElementById('location-search');
 const btnResetView = document.getElementById('btn-reset-view');
 const btnEditorToggle = document.getElementById('btn-editor-toggle');
 
@@ -59,6 +72,7 @@ const btnExportJson = document.getElementById('btn-export-json');
 
 // --- INICIALIZACIÓN ---
 async function init() {
+  locationSelect.disabled = true;
   initScene();
   initLights();
   initHighlightMarker();
@@ -77,17 +91,17 @@ async function init() {
 // 1. Escena, Cámara y Renderer
 function initScene() {
   scene = new THREE.Scene();
-  scene.background = new THREE.Color(0xdce7f0);
-  scene.fog = new THREE.FogExp2(0xdce7f0, 0.0006);
+  scene.background = new THREE.Color(0xe9eef0);
+  scene.fog = new THREE.FogExp2(0xe9eef0, 0.00045);
 
   const aspect = window.innerWidth / window.innerHeight;
-  camera = new THREE.PerspectiveCamera(45, aspect, 0.5, 5000);
+  camera = new THREE.PerspectiveCamera(45, aspect, 0.2, 5000);
   camera.position.copy(initialView.position);
 
   renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
   renderer.setSize(window.innerWidth, window.innerHeight);
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-  renderer.shadowMap.enabled = true;
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, MAX_PIXEL_RATIO));
+  renderer.shadowMap.enabled = ENABLE_SHADOWS;
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.1;
@@ -98,7 +112,7 @@ function initScene() {
   controls.enableDamping = true;
   controls.dampingFactor = 0.06;
   controls.maxPolarAngle = Math.PI / 2 - 0.02; // No bajar bajo el suelo
-  controls.minDistance = 2;
+  controls.minDistance = 4;
   controls.maxDistance = 2000;
   controls.target.copy(initialView.target);
 }
@@ -114,48 +128,41 @@ function initLights() {
 
   sunLight = new THREE.DirectionalLight(0xfff5e4, 1.4);
   sunLight.position.set(200, 350, 180);
-  sunLight.castShadow = true;
+  sunLight.castShadow = ENABLE_SHADOWS;
   sunLight.shadow.mapSize.width = 2048;
   sunLight.shadow.mapSize.height = 2048;
   sunLight.shadow.bias = -0.0005;
   scene.add(sunLight);
 }
 
-// 3. Marcador de resaltado (Aro pulsante y baliza - ROJO)
+// 3. Marcador ligero: aro rojo y una guía vertical translúcida.
 function initHighlightMarker() {
-  const group = new THREE.Group();
+  highlightMarker = new THREE.Group();
 
-  // Anillo exterior brillante rojo
-  const ringGeo = new THREE.RingGeometry(1.8, 2.5, 32);
-  ringGeo.rotateX(-Math.PI / 2);
-  const ringMat = new THREE.MeshBasicMaterial({
-    color: 0xff1e1e,
-    side: THREE.DoubleSide,
-    transparent: true,
-    opacity: 0.95
-  });
-  const ring = new THREE.Mesh(ringGeo, ringMat);
-  group.add(ring);
+  const ring = new THREE.Mesh(
+    new THREE.RingGeometry(1.25, 1.75, 32),
+    new THREE.MeshBasicMaterial({
+      color: 0xf04747, transparent: true, opacity: 0.85,
+      depthWrite: false, side: THREE.DoubleSide
+    })
+  );
+  ring.rotation.x = -Math.PI / 2;
+  ring.position.y = 0.06;
+  ring.name = 'aro';
+  highlightMarker.add(ring);
 
-  // Baliza vertical visible roja
-  const beaconGeo = new THREE.CylinderGeometry(0.12, 0.12, 6, 16);
-  beaconGeo.translate(0, 3, 0);
-  const beaconMat = new THREE.MeshBasicMaterial({
-    color: 0xff2828,
-    transparent: true,
-    opacity: 0.85
-  });
-  const beacon = new THREE.Mesh(beaconGeo, beaconMat);
-  group.add(beacon);
-
-  // Luz puntual roja para iluminar la entrada seleccionada
-  const pointLight = new THREE.PointLight(0xff1e1e, 3, 15);
-  pointLight.position.set(0, 3, 0);
-  group.add(pointLight);
-
-  group.visible = false;
-  scene.add(group);
-  highlightMarker = group;
+  const beam = new THREE.Mesh(
+    new THREE.CylinderGeometry(0.12, 0.24, 5, 12, 1, true),
+    new THREE.MeshBasicMaterial({
+      color: 0xff4c50, transparent: true, opacity: 0.18,
+      depthWrite: false, side: THREE.DoubleSide
+    })
+  );
+  beam.position.y = 2.5;
+  highlightMarker.add(beam);
+  highlightMarker.userData.ring = ring;
+  highlightMarker.visible = false;
+  scene.add(highlightMarker);
 }
 
 // 4. Carga del modelo GLB limpio
@@ -169,9 +176,11 @@ function loadCampusModel() {
 
       campusModel.traverse((child) => {
         if (child.isMesh) {
-          child.castShadow = true;
-          child.receiveShadow = true;
-          if (child.material) {
+          // Las copias de vegetación necesitan límites correctos para el recorte de cámara.
+          if (child.isInstancedMesh) child.computeBoundingSphere();
+          child.castShadow = ENABLE_SHADOWS;
+          child.receiveShadow = ENABLE_SHADOWS;
+          if (child.material && typeof child.material.roughness === 'number') {
             child.material.roughness = Math.max(child.material.roughness, 0.35);
           }
         }
@@ -201,6 +210,8 @@ function loadCampusModel() {
       camera.position.copy(initialView.position);
       controls.minDistance = 3;
       controls.maxDistance = maxDim * 3.5;
+      camera.far = Math.max(1500, maxDim * 6);
+      camera.updateProjectionMatrix();
       controls.update();
 
       // Ajustar sombras según la escala real del campus
@@ -216,6 +227,9 @@ function loadCampusModel() {
         sunLight.shadow.camera.updateProjectionMatrix();
         scene.add(sunLight.target);
       }
+
+      // Habilitar el buscador solo cuando el modelo ya está listo
+      locationSelect.disabled = false;
 
       // Ocultar pantalla de carga
       loaderStatus.textContent = '¡Campus listo!';
@@ -251,65 +265,96 @@ async function loadLocationsData() {
   }
 }
 
-// 6. Poblar menús desplegables
-function populateDropdowns() {
-  locationSelect.innerHTML = '<option value="">📍 Seleccionar aula o zona...</option>';
-  editorLocSelect.innerHTML = '<option value="">Selecciona aula para calibrar...</option>';
-
-  locationsData.forEach((loc) => {
-    const opt = document.createElement('option');
-    opt.value = loc.id;
-    opt.textContent = loc.name;
-    locationSelect.appendChild(opt);
-
-    const optEdit = document.createElement('option');
-    optEdit.value = loc.id;
-    optEdit.textContent = loc.name;
-    editorLocSelect.appendChild(optEdit);
-  });
+// 6. Búsqueda y menú: reutilizamos las 84 ubicaciones del JSON.
+function normalizeText(value) {
+  return value.toLowerCase().normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, ' ').trim().replace(/\s+/g, ' ');
 }
 
-// 7. Transición suave de cámara (Easing)
+function populateDropdowns() {
+  editorLocSelect.innerHTML = '<option value="">Selecciona aula para calibrar...</option>';
+  locationsData.forEach((loc) => {
+    const option = new Option(loc.name, loc.id);
+    editorLocSelect.add(option);
+  });
+  filterLocations();
+}
+
+function filterLocations() {
+  const query = normalizeText(locationSearch.value.trim());
+  const selected = locationSelect.value;
+  const matches = locationsData.filter((loc) => normalizeText(loc.name).includes(query));
+
+  locationSelect.replaceChildren(new Option(
+    query ? `${matches.length} resultado(s) · Elige un lugar` : 'Seleccionar aula o zona...',
+    ''
+  ));
+  matches.forEach((loc) => locationSelect.add(new Option(loc.name, loc.id)));
+  locationSelect.value = matches.some((loc) => loc.id === selected) ? selected : '';
+}
+
+// 7. Usar los puntos ya calibrados sin apuntar por debajo del suelo.
+function validPoint(point) {
+  return Array.isArray(point) && point.length === 3 && point.every(Number.isFinite);
+}
+
 function flyToLocation(loc) {
   currentLocation = loc;
+  lastRaycastPoint = null;
+  markerCoordsInfo.textContent = 'Haz clic sobre el modelo';
 
-  // Si tiene coordenadas guardadas válidas
-  const hasCamCoords = loc.camera && loc.camera.position && (loc.camera.position[0] !== 0 || loc.camera.position[1] !== 50);
+  const rawMarker = loc.highlight?.position;
+  const marker = validPoint(rawMarker) && rawMarker.some((number) => number !== 0)
+    ? new THREE.Vector3(...rawMarker) : null;
+  const savedPosition = validPoint(loc.camera?.position);
+  const savedTarget = validPoint(loc.camera?.target);
 
-  if (hasCamCoords) {
-    targetCamPos.set(...loc.camera.position);
-    endControlsTarget.set(...loc.camera.target);
-  } else if (loc.highlight && loc.highlight.position && (loc.highlight.position[0] !== 0 || loc.highlight.position[1] !== 0)) {
-    // Si tiene posición de marcador calculada
-    const markPos = new THREE.Vector3(...loc.highlight.position);
-    endControlsTarget.copy(markPos);
-    targetCamPos.set(markPos.x + 20, markPos.y + 15, markPos.z + 22);
-  } else {
-    // Vista general mientras se calibra la posición exacta
-    endControlsTarget.copy(initialView.target);
-    targetCamPos.copy(initialView.position);
+  if (savedPosition) targetCamPos.set(...loc.camera.position);
+  else targetCamPos.copy(initialView.position);
+
+  if (savedTarget) endControlsTarget.set(...loc.camera.target);
+  else endControlsTarget.copy(initialView.target);
+
+  if (marker) {
+    // Algunos objetivos antiguos miran decenas de metros debajo de la puerta.
+    if (!savedTarget || endControlsTarget.distanceTo(marker) > 18 || endControlsTarget.y < marker.y - 5) {
+      endControlsTarget.copy(marker);
+      endControlsTarget.y += 1.2;
+    }
+
+    const offset = targetCamPos.clone().sub(marker);
+    const horizontal = Math.hypot(offset.x, offset.z);
+
+    // Respetar la dirección original, pero evitar vistas demasiado distantes.
+    if (!savedPosition || horizontal < 5 || horizontal > 55) {
+      const direction = new THREE.Vector3(offset.x, 0, offset.z);
+      if (direction.lengthSq() < 0.001) direction.set(1, 0, 1);
+      direction.normalize().multiplyScalar(24);
+      targetCamPos.set(marker.x + direction.x, marker.y + 12, marker.z + direction.z);
+    } else {
+      targetCamPos.y = THREE.MathUtils.clamp(targetCamPos.y, marker.y + 4, marker.y + 38);
+    }
   }
 
   startCamPos.copy(camera.position);
   startControlsTarget.copy(controls.target);
-  transitionStartTime = performance.now();
-  isTransitioning = true;
+  startCameraTransition();
 
-  // Posicionar marcador visual
-  if (loc.highlight && loc.highlight.position && (loc.highlight.position[0] !== 0 || loc.highlight.position[1] !== 0)) {
-    highlightMarker.position.set(...loc.highlight.position);
+  if (marker) {
+    highlightMarker.position.copy(marker);
+    highlightMarker.position.y += 0.08;
     highlightMarker.visible = true;
   } else {
     highlightMarker.visible = false;
   }
-
-  // Mostrar tarjeta de información con foto real
   displayInfoModal(loc);
 }
 
 // 8. Mostrar tarjeta con foto de la vida real o dejar en blanco
 function displayInfoModal(loc) {
   modalTitle.textContent = loc.name;
+  modalPhoto.alt = `Fotografía de ${loc.name}`;
 
   if (loc.image) {
     // Codificar cada segmento para que caracteres como '#' y espacios no rompan la URL
@@ -317,12 +362,16 @@ function displayInfoModal(loc) {
       .split('/')
       .map((seg) => encodeURIComponent(seg))
       .join('/');
+    modalPhoto.onerror = () => {
+      modalPhoto.classList.add('hidden');
+      modalNoPhoto.classList.remove('hidden');
+    };
     modalPhoto.src = `/${encodedPath}`;
     modalPhoto.classList.remove('hidden');
     modalNoPhoto.classList.add('hidden');
   } else {
     // Si no tiene foto, dejamos el contenedor limpio sin imagen
-    modalPhoto.src = '';
+    modalPhoto.removeAttribute('src');
     modalPhoto.classList.add('hidden');
     modalNoPhoto.classList.remove('hidden');
   }
@@ -336,6 +385,8 @@ function closeModal() {
   highlightMarker.visible = false;
   currentLocation = null;
   locationSelect.value = '';
+  isTransitioning = false;
+  controls.enabled = true;
 }
 
 // Restablecer vista inicial
@@ -345,13 +396,22 @@ function resetToOverview() {
   targetCamPos.copy(initialView.position);
   startControlsTarget.copy(controls.target);
   endControlsTarget.copy(initialView.target);
-  transitionStartTime = performance.now();
-  isTransitioning = true;
+  startCameraTransition();
 }
 
 // 9. Event Listeners
 function initEventListeners() {
   window.addEventListener('resize', onWindowResize);
+  locationSearch.addEventListener('input', filterLocations);
+  locationSearch.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter' && locationSearch.value.trim()) {
+      const firstResult = locationSelect.options[1];
+      if (!firstResult) return;
+      locationSelect.value = firstResult.value;
+      locationSelect.dispatchEvent(new Event('change'));
+      locationSearch.blur();
+    }
+  });
 
   // Cambio en el desplegable principal
   locationSelect.addEventListener('change', (e) => {
@@ -388,6 +448,12 @@ function initEventListeners() {
     editorPanel.classList.add('hidden');
   });
 
+  // No reutilizar accidentalmente un clic anterior al cambiar de aula.
+  editorLocSelect.addEventListener('change', () => {
+    lastRaycastPoint = null;
+    markerCoordsInfo.textContent = 'Haz clic sobre el modelo';
+  });
+
   // Editor: Guardar vista actual a aula seleccionada
   btnSaveCurrentLoc.addEventListener('click', async () => {
     const locId = editorLocSelect.value || (currentLocation ? currentLocation.id : null);
@@ -421,6 +487,7 @@ function initEventListeners() {
           size: [2, 3]
         };
         highlightMarker.position.copy(lastRaycastPoint);
+        highlightMarker.position.y += 0.08;
         highlightMarker.visible = true;
       }
 
@@ -480,16 +547,27 @@ function initEventListeners() {
         lastRaycastPoint = intersects[0].point;
         markerCoordsInfo.textContent = `X: ${lastRaycastPoint.x.toFixed(2)}, Y: ${lastRaycastPoint.y.toFixed(2)}, Z: ${lastRaycastPoint.z.toFixed(2)}`;
         highlightMarker.position.copy(lastRaycastPoint);
+        highlightMarker.position.y += 0.08;
         highlightMarker.visible = true;
       }
     }
   });
 
-  // Atajo de teclado: Tecla 'E' para calibrador, 'Escape' para cerrar tarjeta
+  // El calibrador solo se abre en desarrollo, nunca en la página pública.
   window.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
-      closeModal();
-    } else if (e.key === 'e' || e.key === 'E') {
+      if (isEditorOpen) {
+        isEditorOpen = false;
+        btnEditorToggle.classList.remove('active');
+        editorPanel.classList.add('hidden');
+      } else {
+        closeModal();
+      }
+      return;
+    }
+
+    const editingText = ['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName);
+    if (!editingText && import.meta.env.DEV && e.key.toLowerCase() === 'e') {
       btnEditorToggle.click();
     }
   });
@@ -510,21 +588,26 @@ function animate(time) {
     const elapsed = performance.now() - transitionStartTime;
     const progress = Math.min(elapsed / transitionDuration, 1);
 
-    // Easing cuadrático suave
-    const ease = progress < 0.5 ? 2 * progress * progress : -1 + (4 - 2 * progress) * progress;
+    // Frenado suave al inicio y al final del recorrido.
+    const ease = progress * progress * progress *
+      (progress * (progress * 6 - 15) + 10);
 
     camera.position.lerpVectors(startCamPos, targetCamPos, ease);
+    // Pequeño arco para que los vuelos largos no atraviesen edificios.
+    const distance = startCamPos.distanceTo(targetCamPos);
+    camera.position.y += Math.sin(Math.PI * ease) * Math.min(18, distance * 0.08);
     controls.target.lerpVectors(startControlsTarget, endControlsTarget, ease);
 
     if (progress >= 1) {
       isTransitioning = false;
+      controls.enabled = true;
     }
   }
 
-  // Animación de pulso del marcador de resaltado
-  if (highlightMarker && highlightMarker.visible) {
-    const pulse = Math.sin(time * 0.005) * 0.15 + 1;
-    highlightMarker.scale.set(pulse, 1, pulse);
+  // Solo pulsa el aro; la guía vertical conserva su altura.
+  if (highlightMarker?.visible) {
+    const pulse = 1 + Math.sin(time * 0.003) * 0.08;
+    highlightMarker.userData.ring.scale.set(pulse, pulse, 1);
   }
 
   // Actualizar coordenadas en el panel de calibración si está abierto
@@ -533,6 +616,8 @@ function animate(time) {
     targetCoordsInfo.textContent = `X: ${controls.target.x.toFixed(1)}, Y: ${controls.target.y.toFixed(1)}, Z: ${controls.target.z.toFixed(1)}`;
   }
 
+  // También actualiza la orientación durante el vuelo, no solo al terminar.
+  // OrbitControls sincroniza su cámara y amortiguación aunque no admita clics.
   controls.update();
   renderer.render(scene, camera);
 }

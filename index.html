@@ -32,15 +32,17 @@
       <span class="brand-sub">Campus 3D</span>
     </div>
 
-    <!-- Menú desplegable principal de aulas -->
+    <!-- Buscar y elegir instalaciones -->
     <div class="selector-wrapper">
-      <select id="location-select" class="location-dropdown" aria-label="Seleccionar aula o sector">
+      <label for="location-search" class="visually-hidden">Buscar una instalación</label>
+      <input id="location-search" class="location-search" type="search" placeholder="Buscar aula o lugar..." autocomplete="off" spellcheck="false" aria-label="Buscar instalaciones">
+      <select id="location-select" class="location-dropdown" aria-label="Elegir resultado de la búsqueda">
         <option value="">📍 Seleccionar aula o zona...</option>
       </select>
     </div>
 
     <div class="nav-actions">
-      <button id="btn-reset-view" class="action-btn" title="Restablecer vista general">
+      <button id="btn-reset-view" class="action-btn" aria-label="Volver a vista general" title="Restablecer vista general">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
           <path d="M3 3v5h5"/>
@@ -59,12 +61,14 @@
     </div>
   </header>
 
+  <p class="controls-hint">Arrastra para girar · Rueda para acercar</p>
+
   <!-- Tarjeta flotante de información del aula/zona seleccionada -->
   <aside id="info-modal" class="info-card hidden">
     <button id="btn-close-modal" class="close-card-btn" aria-label="Cerrar">&times;</button>
     
     <div class="card-header">
-      <span class="card-badge">ZONA DETECTADA</span>
+      <span class="card-badge">Explorando el campus</span>
       <h2 id="modal-title" class="card-title">Nombre del Aula</h2>
     </div>
 
@@ -85,7 +89,7 @@
   <section id="editor-panel" class="editor-drawer hidden">
     <div class="editor-header">
       <h3>🛠️ Calibrador de Ubicaciones</h3>
-      <button id="btn-close-editor" class="close-card-btn">&times;</button>
+      <button id="btn-close-editor" class="close-card-btn" aria-label="Cerrar calibrador">&times;</button>
     </div>
     <div class="editor-body">
       <p class="editor-hint">Navega la cámara hasta la vista deseada y haz clic en la puerta del aula en el modelo 3D para posicionar el marcador.</p>
