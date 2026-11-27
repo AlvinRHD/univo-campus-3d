@@ -1,0 +1,2358 @@
+{
+  "version": "1.0",
+  "total": 84,
+  "locations": [
+    {
+      "id": "area-de-pisina",
+      "name": "Area de Pisina",
+      "image": null,
+      "camera": {
+        "position": [
+          32.5,
+          15.15,
+          92.78
+        ],
+        "target": [
+          101.84,
+          -35.18,
+          48.91
+        ]
+      },
+      "highlight": {
+        "position": [
+          68.81,
+          0.69,
+          79.32
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "area-de-reciclaje",
+      "name": "Area de reciclaje",
+      "image": null,
+      "camera": {
+        "position": [
+          -37.19,
+          4.27,
+          118.47
+        ],
+        "target": [
+          -52.08,
+          -14.51,
+          168.75
+        ]
+      },
+      "highlight": {
+        "position": [
+          -49.77,
+          0.5,
+          144.74
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "area-de-sembradillo",
+      "name": "Area de sembradillo",
+      "image": null,
+      "camera": {
+        "position": [
+          -4.29,
+          99.74,
+          42.44
+        ],
+        "target": [
+          2.23,
+          3.53,
+          -52.74
+        ]
+      },
+      "highlight": {
+        "position": [
+          -16.21,
+          0.39,
+          -30.97
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "arsenal-de-topograf-a",
+      "name": "Arsenal de Topografía",
+      "image": "images/aulas/Arsenal de topografía.jpeg",
+      "camera": {
+        "position": [
+          -115.8,
+          20.81,
+          74.54
+        ],
+        "target": [
+          -90.2,
+          -25.41,
+          82.76
+        ]
+      },
+      "highlight": {
+        "position": [
+          -101,
+          0.23,
+          72.66
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "auditorium-auditorio-principal",
+      "name": "Auditorium / Auditorio Principal",
+      "image": "images/aulas/Auditorium. .jpeg",
+      "camera": {
+        "position": [
+          28.72,
+          7.05,
+          112.65
+        ],
+        "target": [
+          -77.71,
+          -38.22,
+          75.45
+        ]
+      },
+      "highlight": {
+        "position": [
+          2.6,
+          0.28,
+          104.93
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-10",
+      "name": "Aula #10",
+      "image": "images/aulas/Aula #10.jpeg",
+      "camera": {
+        "position": [
+          -125.98,
+          9.81,
+          105.01
+        ],
+        "target": [
+          -108.78,
+          -24.35,
+          40.17
+        ]
+      },
+      "highlight": {
+        "position": [
+          -122.68,
+          0.24,
+          84.28
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-11",
+      "name": "Aula #11",
+      "image": "images/aulas/Aula #11.jpeg",
+      "camera": {
+        "position": [
+          -133.85,
+          10.23,
+          102.7
+        ],
+        "target": [
+          -116.65,
+          -23.93,
+          37.86
+        ]
+      },
+      "highlight": {
+        "position": [
+          -129.72,
+          0.24,
+          82.23
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-12",
+      "name": "Aula #12",
+      "image": "images/aulas/AUla #12.jpeg",
+      "camera": {
+        "position": [
+          -143.1,
+          6.3,
+          96.46
+        ],
+        "target": [
+          -125.14,
+          -23.17,
+          35.21
+        ]
+      },
+      "highlight": {
+        "position": [
+          -136.99,
+          0.24,
+          80.05
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-13",
+      "name": "Aula #13",
+      "image": "images/aulas/Aula #13.jpeg",
+      "camera": {
+        "position": [
+          -151.6,
+          6.19,
+          93.35
+        ],
+        "target": [
+          -125.14,
+          -23.17,
+          35.21
+        ]
+      },
+      "highlight": {
+        "position": [
+          -144.35,
+          0.24,
+          77.64
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-14",
+      "name": "Aula #14",
+      "image": "images/aulas/Aula #14.jpeg",
+      "camera": {
+        "position": [
+          -160.9,
+          3.38,
+          83.68
+        ],
+        "target": [
+          5.79,
+          -1.15,
+          -69.77
+        ]
+      },
+      "highlight": {
+        "position": [
+          -151.43,
+          0.24,
+          75.01
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-19",
+      "name": "Aula #19",
+      "image": "images/aulas/Aula #19.jpeg",
+      "camera": {
+        "position": [
+          -86.37,
+          4.87,
+          45.93
+        ],
+        "target": [
+          -87.1,
+          3.22,
+          65.81
+        ]
+      },
+      "highlight": {
+        "position": [
+          -95.49,
+          0.22,
+          62.98
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-20",
+      "name": "Aula #20",
+      "image": "images/aulas/Aula #20.jpeg",
+      "camera": {
+        "position": [
+          -85.28,
+          5.03,
+          45.98
+        ],
+        "target": [
+          -86,
+          3.38,
+          65.86
+        ]
+      },
+      "highlight": {
+        "position": [
+          -86.64,
+          0.23,
+          66.3
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-21",
+      "name": "Aula #21",
+      "image": "images/aulas/Aula #21 .jpeg",
+      "camera": {
+        "position": [
+          -79.57,
+          8.66,
+          48.59
+        ],
+        "target": [
+          -82.61,
+          3.92,
+          67.75
+        ]
+      },
+      "highlight": {
+        "position": [
+          -79.45,
+          0.22,
+          68.28
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-22",
+      "name": "Aula #22",
+      "image": "images/aulas/Aula # 22 .jpeg",
+      "camera": {
+        "position": [
+          -60.94,
+          2.72,
+          66.78
+        ],
+        "target": [
+          -72.02,
+          2.49,
+          70.03
+        ]
+      },
+      "highlight": {
+        "position": [
+          -72.03,
+          0.21,
+          70.03
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-25",
+      "name": "Aula #25",
+      "image": null,
+      "camera": {
+        "position": [
+          -0.69,
+          11.19,
+          118.09
+        ],
+        "target": [
+          124.89,
+          7.59,
+          133.24
+        ]
+      },
+      "highlight": {
+        "position": [
+          35.44,
+          4.18,
+          110.84
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-26",
+      "name": "Aula #26",
+      "image": null,
+      "camera": {
+        "position": [
+          -0.69,
+          11.19,
+          118.09
+        ],
+        "target": [
+          124.89,
+          7.59,
+          133.24
+        ]
+      },
+      "highlight": {
+        "position": [
+          31.99,
+          4.63,
+          115.54
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-27",
+      "name": "Aula #27",
+      "image": null,
+      "camera": {
+        "position": [
+          -0.69,
+          11.19,
+          118.09
+        ],
+        "target": [
+          124.89,
+          7.59,
+          133.24
+        ]
+      },
+      "highlight": {
+        "position": [
+          31.96,
+          3.93,
+          122.15
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-28",
+      "name": "Aula #28",
+      "image": null,
+      "camera": {
+        "position": [
+          -0.69,
+          11.19,
+          118.09
+        ],
+        "target": [
+          124.89,
+          7.59,
+          133.24
+        ]
+      },
+      "highlight": {
+        "position": [
+          28.25,
+          4.06,
+          133.59
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-29",
+      "name": "Aula #29",
+      "image": null,
+      "camera": {
+        "position": [
+          83.79,
+          10.21,
+          129.59
+        ],
+        "target": [
+          31.1,
+          7.27,
+          124.48
+        ]
+      },
+      "highlight": {
+        "position": [
+          52.64,
+          4.4,
+          108.4
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-30",
+      "name": "Aula #30",
+      "image": null,
+      "camera": {
+        "position": [
+          83.79,
+          10.22,
+          129.59
+        ],
+        "target": [
+          31.1,
+          7.27,
+          124.48
+        ]
+      },
+      "highlight": {
+        "position": [
+          50.41,
+          4.21,
+          115.24
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-31",
+      "name": "Aula #31",
+      "image": null,
+      "camera": {
+        "position": [
+          83.79,
+          10.22,
+          129.59
+        ],
+        "target": [
+          31.1,
+          7.27,
+          124.48
+        ]
+      },
+      "highlight": {
+        "position": [
+          50.2,
+          4.97,
+          123.57
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-32",
+      "name": "Aula #32",
+      "image": null,
+      "camera": {
+        "position": [
+          83.79,
+          10.22,
+          129.59
+        ],
+        "target": [
+          31.1,
+          7.27,
+          124.48
+        ]
+      },
+      "highlight": {
+        "position": [
+          45.49,
+          4.24,
+          130.41
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-33",
+      "name": "Aula #33",
+      "image": null,
+      "camera": {
+        "position": [
+          83.79,
+          10.22,
+          129.59
+        ],
+        "target": [
+          31.1,
+          7.27,
+          124.48
+        ]
+      },
+      "highlight": {
+        "position": [
+          45.69,
+          4.77,
+          136.49
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-34",
+      "name": "Aula #34",
+      "image": null,
+      "camera": {
+        "position": [
+          -4.02,
+          20.51,
+          111.87
+        ],
+        "target": [
+          117.98,
+          -15.97,
+          132.41
+        ]
+      },
+      "highlight": {
+        "position": [
+          33.6,
+          8.12,
+          110.61
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-35",
+      "name": "Aula #35",
+      "image": null,
+      "camera": {
+        "position": [
+          -4.02,
+          20.51,
+          111.87
+        ],
+        "target": [
+          117.98,
+          -15.97,
+          132.41
+        ]
+      },
+      "highlight": {
+        "position": [
+          32.17,
+          7.82,
+          115.01
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-36",
+      "name": "Aula #36",
+      "image": null,
+      "camera": {
+        "position": [
+          -3.93,
+          20.51,
+          111.31
+        ],
+        "target": [
+          117.98,
+          -15.97,
+          132.41
+        ]
+      },
+      "highlight": {
+        "position": [
+          29.97,
+          8.48,
+          121
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-37",
+      "name": "Aula #37",
+      "image": "images/aulas/Edificio de biblioteca Aula #37 .jpeg",
+      "camera": {
+        "position": [
+          -3.93,
+          20.51,
+          111.31
+        ],
+        "target": [
+          117.98,
+          -15.97,
+          132.41
+        ]
+      },
+      "highlight": {
+        "position": [
+          26.65,
+          8.12,
+          131.95
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-38",
+      "name": "Aula #38",
+      "image": null,
+      "camera": {
+        "position": [
+          75.44,
+          14.13,
+          115.9
+        ],
+        "target": [
+          33.03,
+          6.34,
+          113.37
+        ]
+      },
+      "highlight": {
+        "position": [
+          52.77,
+          7.35,
+          108
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-39",
+      "name": "Aula #39",
+      "image": null,
+      "camera": {
+        "position": [
+          75.44,
+          14.13,
+          115.9
+        ],
+        "target": [
+          33.03,
+          6.34,
+          113.37
+        ]
+      },
+      "highlight": {
+        "position": [
+          50.35,
+          7.57,
+          115.44
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-40",
+      "name": "Aula #40",
+      "image": null,
+      "camera": {
+        "position": [
+          72.29,
+          16.27,
+          137.27
+        ],
+        "target": [
+          32.19,
+          7.55,
+          123.84
+        ]
+      },
+      "highlight": {
+        "position": [
+          50.15,
+          8.07,
+          122.76
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-41",
+      "name": "Aula #41",
+      "image": null,
+      "camera": {
+        "position": [
+          72.16,
+          16.63,
+          137.44
+        ],
+        "target": [
+          32.19,
+          7.55,
+          123.84
+        ]
+      },
+      "highlight": {
+        "position": [
+          45.53,
+          7.73,
+          130.27
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-42",
+      "name": "Aula #42",
+      "image": null,
+      "camera": {
+        "position": [
+          72.16,
+          16.63,
+          137.44
+        ],
+        "target": [
+          32.19,
+          7.55,
+          123.84
+        ]
+      },
+      "highlight": {
+        "position": [
+          43.38,
+          7.64,
+          136.89
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-9",
+      "name": "Aula #9",
+      "image": "images/aulas/Aula #9 .jpeg",
+      "camera": {
+        "position": [
+          -96.16,
+          23.94,
+          72.68
+        ],
+        "target": [
+          -99.98,
+          -8.41,
+          84.07
+        ]
+      },
+      "highlight": {
+        "position": [
+          -98.99,
+          0.23,
+          81.42
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-5",
+      "name": "Aula 5",
+      "image": "images/aulas/Aula 5, misma direccion.jpeg",
+      "camera": {
+        "position": [
+          -33.73,
+          2.22,
+          127.25
+        ],
+        "target": [
+          -33.67,
+          -1,
+          106.12
+        ]
+      },
+      "highlight": {
+        "position": [
+          -31.26,
+          0.24,
+          114.61
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "aula-8-cdt-3",
+      "name": "Aula 8 / CDT-3",
+      "image": "images/aulas/AULA 8 CDT3 .jpeg",
+      "camera": {
+        "position": [
+          -43.18,
+          5.9,
+          118.92
+        ],
+        "target": [
+          -49.6,
+          3.49,
+          104.18
+        ]
+      },
+      "highlight": {
+        "position": [
+          -50.3,
+          0.24,
+          107.51
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "banos-cafetin",
+      "name": "Baños cafetín",
+      "image": "images/aulas/Baños.jpeg",
+      "camera": {
+        "position": [
+          -2.43,
+          2.91,
+          93.14
+        ],
+        "target": [
+          -17,
+          -9.38,
+          61.49
+        ]
+      },
+      "highlight": {
+        "position": [
+          -3.82,
+          0.29,
+          86.63
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "banos-de-nave-principal",
+      "name": "Baños de nave principal",
+      "image": null,
+      "camera": {
+        "position": [
+          -62.12,
+          12.11,
+          104.83
+        ],
+        "target": [
+          -77.37,
+          -2.09,
+          100.06
+        ]
+      },
+      "highlight": {
+        "position": [
+          -71.86,
+          0.23,
+          106.11
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "cafet-n-central",
+      "name": "Cafetín Central",
+      "image": null,
+      "camera": {
+        "position": [
+          25.2,
+          4.35,
+          98.31
+        ],
+        "target": [
+          -16.51,
+          -8.97,
+          57.82
+        ]
+      },
+      "highlight": {
+        "position": [
+          15.21,
+          0.26,
+          81.8
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "cancha-de-zona-de-pisina",
+      "name": "Cancha de zona de Pisina",
+      "image": null,
+      "camera": {
+        "position": [
+          46.92,
+          47,
+          56.28
+        ],
+        "target": [
+          111.23,
+          -22.12,
+          37.52
+        ]
+      },
+      "highlight": {
+        "position": [
+          88.8,
+          0,
+          34.49
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "centro-de-orientacion-de-carrera-coc",
+      "name": "Centro de Orientacion de Carrera (COC)",
+      "image": null,
+      "camera": {
+        "position": [
+          -71.78,
+          9.74,
+          110.89
+        ],
+        "target": [
+          -76.44,
+          0.31,
+          124.77
+        ]
+      },
+      "highlight": {
+        "position": [
+          -73.42,
+          0.32,
+          127.49
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "centro-de-tecnolog-a-7",
+      "name": "Centro de Tecnología #7",
+      "image": "images/aulas/Centro de tecnología #7 .jpeg",
+      "camera": {
+        "position": [
+          -86.61,
+          23.38,
+          74.3
+        ],
+        "target": [
+          -90.44,
+          -8.97,
+          85.68
+        ]
+      },
+      "highlight": {
+        "position": [
+          -90.48,
+          0.23,
+          83.84
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "cl-nica-m-dica-social",
+      "name": "Clínica Médica / Social",
+      "image": "images/aulas/Clínica medica.jpeg",
+      "camera": {
+        "position": [
+          -74.69,
+          2.76,
+          121.34
+        ],
+        "target": [
+          -72.98,
+          -3.57,
+          101
+        ]
+      },
+      "highlight": {
+        "position": [
+          -75.89,
+          0.23,
+          110.88
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "coordinaci-n-de-centros-de-tecnolog-a-cdt-2",
+      "name": "Coordinación de Centros de Tecnología (CDT-2)",
+      "image": "images/aulas/Cordinacion de centros de tecnologia.jpeg",
+      "camera": {
+        "position": [
+          -67.53,
+          17.13,
+          99.07
+        ],
+        "target": [
+          -76.78,
+          -2.13,
+          98.21
+        ]
+      },
+      "highlight": {
+        "position": [
+          -77.22,
+          4.32,
+          97.62
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "coordinaci-n-de-laboratorio-de-optometr-a",
+      "name": "Coordinación de Laboratorio de Optometría",
+      "image": "images/aulas/Cordinación de laboratorio de optometria.jpeg",
+      "camera": {
+        "position": [
+          -54.5,
+          6.01,
+          62.4
+        ],
+        "target": [
+          -65.38,
+          -3.66,
+          78.06
+        ]
+      },
+      "highlight": {
+        "position": [
+          -64.33,
+          0.23,
+          73.32
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "c-mara-de-gissel",
+      "name": "Cámara de Gissel",
+      "image": "images/aulas/Cámara de Gissel .jpeg",
+      "camera": {
+        "position": [
+          -137.17,
+          10.18,
+          33.16
+        ],
+        "target": [
+          -145.3,
+          -19.23,
+          70.95
+        ]
+      },
+      "highlight": {
+        "position": [
+          -139.01,
+          0.21,
+          48.7
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "direcci-n-de-investigaci-n",
+      "name": "Dirección de Investigación",
+      "image": null,
+      "camera": {
+        "position": [
+          -71.78,
+          9.74,
+          110.89
+        ],
+        "target": [
+          -76.44,
+          0.31,
+          124.77
+        ]
+      },
+      "highlight": {
+        "position": [
+          -78.52,
+          0.36,
+          125.53
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "direcci-n-de-vinculaci-n-social",
+      "name": "Dirección de Vinculación Social",
+      "image": "images/aulas/Dirección de Vinculación Social .jpeg",
+      "camera": {
+        "position": [
+          -63.64,
+          3.21,
+          125.42
+        ],
+        "target": [
+          -61.68,
+          -4.05,
+          102.1
+        ]
+      },
+      "highlight": {
+        "position": [
+          -59.2,
+          0.82,
+          117.8
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "dojo-de-karate",
+      "name": "Dojo de Karate",
+      "image": "images/aulas/Dojo de Karate .jpeg",
+      "camera": {
+        "position": [
+          -37.31,
+          2.59,
+          75.11
+        ],
+        "target": [
+          -58.59,
+          1.01,
+          83.36
+        ]
+      },
+      "highlight": {
+        "position": [
+          -47.59,
+          0.22,
+          78.31
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "edificio-de-ingenier-a-el-ctrica",
+      "name": "Edificio de Ingeniería Eléctrica",
+      "image": null,
+      "camera": {
+        "position": [
+          17.34,
+          40.14,
+          51.33
+        ],
+        "target": [
+          19.04,
+          31.94,
+          44.54
+        ]
+      },
+      "highlight": {
+        "position": [
+          26.01,
+          0.03,
+          24.93
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "edificio-de-laboratorio-de-aguas",
+      "name": "Edificio de Laboratorio de Aguas",
+      "image": null,
+      "camera": {
+        "position": [
+          -117.17,
+          33.01,
+          -26.76
+        ],
+        "target": [
+          -164.98,
+          8.35,
+          -41.08
+        ]
+      },
+      "highlight": {
+        "position": [
+          -155.94,
+          0.28,
+          -47.82
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "entrada-principal-univo",
+      "name": "Entrada Principal UNIVO",
+      "image": null,
+      "camera": {
+        "position": [
+          -199.64,
+          2.97,
+          110.45
+        ],
+        "target": [
+          -163.47,
+          -0.14,
+          -40.55
+        ]
+      },
+      "highlight": {
+        "position": [
+          -192.99,
+          0.04,
+          94.82
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "facultad-de-ciencias-de-la-salud-atras",
+      "name": "Facultad De Ciencias de la Salud Atras",
+      "image": "images/aulas/Facultad de ciencias de la salud. .jpeg",
+      "camera": {
+        "position": [
+          -54.29,
+          22.08,
+          100.29
+        ],
+        "target": [
+          -50.25,
+          0.54,
+          89.36
+        ]
+      },
+      "highlight": {
+        "position": [
+          -49.63,
+          0.27,
+          93.99
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "facultad-de-ciencias-de-la-salud-frente",
+      "name": "Facultad De Ciencias De La Salud Frente",
+      "image": "images/aulas/Facultad de Ciencias de la Salud .jpeg",
+      "camera": {
+        "position": [
+          -58.4,
+          1.13,
+          66.27
+        ],
+        "target": [
+          -50.25,
+          0.54,
+          89.36
+        ]
+      },
+      "highlight": {
+        "position": [
+          -55.41,
+          0.28,
+          76.42
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "facultad-de-ingenier-a-y-arquitectura",
+      "name": "Facultad de Ingeniería y Arquitectura",
+      "image": "images/aulas/Facultad de ingeniería y arquitectura.jpeg",
+      "camera": {
+        "position": [
+          -116,
+          5.12,
+          93.8
+        ],
+        "target": [
+          -114.65,
+          -26.3,
+          41.17
+        ]
+      },
+      "highlight": {
+        "position": [
+          -115.69,
+          0.24,
+          86.95
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "gym-univo",
+      "name": "Gym UNIVO",
+      "image": "images/aulas/Gym Univo .jpeg",
+      "camera": {
+        "position": [
+          -41.88,
+          5.51,
+          124.71
+        ],
+        "target": [
+          -36.9,
+          -1.38,
+          105.1
+        ]
+      },
+      "highlight": {
+        "position": [
+          -43.58,
+          0.24,
+          109.52
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "intendente",
+      "name": "Intendente",
+      "image": "images/aulas/Intendente.jpeg",
+      "camera": {
+        "position": [
+          -116.55,
+          22.99,
+          80.88
+        ],
+        "target": [
+          -102.79,
+          -8.62,
+          82.53
+        ]
+      },
+      "highlight": {
+        "position": [
+          -105.35,
+          0.23,
+          84.07
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "laboratorio-de-arquitectura-bioclim-tica-y-unidad-de-arte-cultura-y-deportes",
+      "name": "Laboratorio de Arquitectura Bioclimática y Unidad de Arte, Cultura y Deportes",
+      "image": "images/aulas/Laboratorio de Arquitectura Bioclimatica y Unidad de arte cultura y deportes.jpeg",
+      "camera": {
+        "position": [
+          -26.53,
+          2.87,
+          129.37
+        ],
+        "target": [
+          -23.05,
+          -2.15,
+          108.89
+        ]
+      },
+      "highlight": {
+        "position": [
+          -24.55,
+          0.24,
+          116
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "laboratorio-de-biologia",
+      "name": "Laboratorio de Biologia",
+      "image": "images/aulas/Laboratorio de Biología y Química  .jpeg",
+      "camera": {
+        "position": [
+          -112.62,
+          3.79,
+          109.87
+        ],
+        "target": [
+          -94.41,
+          -3.32,
+          95.09
+        ]
+      },
+      "highlight": {
+        "position": [
+          -105.89,
+          0.29,
+          99.8
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "laboratorio-de-dise-o-1",
+      "name": "Laboratorio de Diseño 1",
+      "image": "images/aulas/Laboratorio de Diseño 1.jpeg",
+      "camera": {
+        "position": [
+          -11.81,
+          3.78,
+          132.09
+        ],
+        "target": [
+          -8.28,
+          -3.87,
+          109.08
+        ]
+      },
+      "highlight": {
+        "position": [
+          -8.45,
+          0.24,
+          120.98
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "laboratorio-de-dise-o-2",
+      "name": "Laboratorio de Diseño 2",
+      "image": "images/aulas/Laboratorio de Diseño 2.jpeg",
+      "camera": {
+        "position": [
+          -16.17,
+          2.4,
+          131.67
+        ],
+        "target": [
+          -14.85,
+          -3.2,
+          107.84
+        ]
+      },
+      "highlight": {
+        "position": [
+          -16.58,
+          0.34,
+          118.04
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "laboratorio-de-farmacolog-a-y-f-sica",
+      "name": "Laboratorio de Farmacología y Física",
+      "image": "images/aulas/Laboratorio de farmacologia y fisica.jpeg",
+      "camera": {
+        "position": [
+          -2.33,
+          17.61,
+          -29.61
+        ],
+        "target": [
+          -11.01,
+          10.84,
+          3.1
+        ]
+      },
+      "highlight": {
+        "position": [
+          -14.28,
+          4.73,
+          13.31
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "laboratorio-de-f-sica",
+      "name": "Laboratorio de Física",
+      "image": "images/aulas/Laboratorio de física .jpeg",
+      "camera": {
+        "position": [
+          0,
+          50,
+          100
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "highlight": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "laboratorio-de-macroanatomia-2",
+      "name": "Laboratorio De Macroanatomia 2",
+      "image": null,
+      "camera": {
+        "position": [
+          -25.61,
+          8.56,
+          50.12
+        ],
+        "target": [
+          -18.63,
+          7.59,
+          2.05
+        ]
+      },
+      "highlight": {
+        "position": [
+          -29.57,
+          4.64,
+          19.74
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "laboratorio-de-macroanatom-a",
+      "name": "Laboratorio de Macroanatomía",
+      "image": "images/aulas/Laboratorio de macroanatomia .jpeg",
+      "camera": {
+        "position": [
+          -25.61,
+          8.56,
+          50.12
+        ],
+        "target": [
+          -18.63,
+          7.59,
+          2.05
+        ]
+      },
+      "highlight": {
+        "position": [
+          -22.68,
+          4.94,
+          21.7
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "laboratorio-de-microanatom-a",
+      "name": "Laboratorio de Microanatomía",
+      "image": "images/aulas/Laboratorio de microanatomia 2 .jpeg",
+      "camera": {
+        "position": [
+          -18.32,
+          8.77,
+          51.17
+        ],
+        "target": [
+          -11.34,
+          7.8,
+          3.11
+        ]
+      },
+      "highlight": {
+        "position": [
+          -4.72,
+          4.96,
+          29.01
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "laboratorio-de-microanatom-a-2",
+      "name": "Laboratorio de Microanatomía 2",
+      "image": "images/aulas/Laboratorio de microanatomia 2 .jpeg",
+      "camera": {
+        "position": [
+          -18.3,
+          8.77,
+          51.17
+        ],
+        "target": [
+          -11.32,
+          7.8,
+          3.11
+        ]
+      },
+      "highlight": {
+        "position": [
+          -11.22,
+          4.69,
+          27.16
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "laboratorio-de-quimica",
+      "name": "Laboratorio de Quimica",
+      "image": "images/aulas/Laboratorio de Biología y Química  .jpeg",
+      "camera": {
+        "position": [
+          -101.93,
+          4.17,
+          117.18
+        ],
+        "target": [
+          -94.41,
+          -3.32,
+          95.09
+        ]
+      },
+      "highlight": {
+        "position": [
+          -96.96,
+          0.31,
+          102.64
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "laboratorio-de-realidad-virtual",
+      "name": "Laboratorio de Realidad Virtual",
+      "image": null,
+      "camera": {
+        "position": [
+          43.71,
+          4.19,
+          82.42
+        ],
+        "target": [
+          44.34,
+          1.99,
+          98.52
+        ]
+      },
+      "highlight": {
+        "position": [
+          50.69,
+          0.78,
+          104.83
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "laboratorio-de-simulaci-n-de-pr-ctica-centro-quir-rgico",
+      "name": "Laboratorio de Simulación de Práctica Centro Quirúrgico",
+      "image": "images/aulas/Laboratorio de simulación de práctica centro quirúrgico.jpeg",
+      "camera": {
+        "position": [
+          0,
+          50,
+          100
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "highlight": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "laboratorio-de-simulaci-n-de-pr-cticas-1",
+      "name": "Laboratorio de Simulación de Prácticas #1",
+      "image": "images/aulas/Laboratorio simulación de prácticas #1.jpeg",
+      "camera": {
+        "position": [
+          -107.5,
+          4.29,
+          44.58
+        ],
+        "target": [
+          -119.35,
+          -12.44,
+          81.65
+        ]
+      },
+      "highlight": {
+        "position": [
+          -114.25,
+          0.22,
+          57.15
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "laboratorio-de-simulaci-n-de-pr-cticas-2",
+      "name": "Laboratorio de Simulación de Prácticas #2",
+      "image": "images/aulas/Laboratorio de simulación de prácticas # 2 .jpeg",
+      "camera": {
+        "position": [
+          -107.5,
+          4.29,
+          44.58
+        ],
+        "target": [
+          -119.35,
+          -12.44,
+          81.65
+        ]
+      },
+      "highlight": {
+        "position": [
+          -107.81,
+          0.22,
+          59.32
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "laboratorio-de-simulaci-n-pr-ctica-nutrici-n-y-dietoterapia",
+      "name": "Laboratorio de Simulación Práctica Nutrición y Dietoterapia",
+      "image": "images/aulas/Laboratorio de simulación practica nutrición y dietoterapia  .jpeg",
+      "camera": {
+        "position": [
+          -62.53,
+          14.32,
+          94.29
+        ],
+        "target": [
+          -84.88,
+          -33.36,
+          58.17
+        ]
+      },
+      "highlight": {
+        "position": [
+          -64.94,
+          0.23,
+          85.76
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "laboratorio-de-suelos-y-materiales-univo",
+      "name": "Laboratorio de Suelos y Materiales UNIVO",
+      "image": "images/aulas/Laboratorio de Suelos y Materiales UNIVO .jpeg",
+      "camera": {
+        "position": [
+          -169.17,
+          5.92,
+          44.25
+        ],
+        "target": [
+          -57.07,
+          3.39,
+          102.91
+        ]
+      },
+      "highlight": {
+        "position": [
+          -150.54,
+          0.19,
+          53.57
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "librer-a-univo",
+      "name": "Librería UNIVO",
+      "image": "images/aulas/Librería UNIVO .jpeg",
+      "camera": {
+        "position": [
+          -0.55,
+          10.86,
+          107.81
+        ],
+        "target": [
+          32.93,
+          2.66,
+          121.12
+        ]
+      },
+      "highlight": {
+        "position": [
+          32.49,
+          0.42,
+          119.96
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "recepci-n-cirug-a-cl-nica",
+      "name": "Recepción Cirugía Clínica",
+      "image": "images/aulas/Recepción cirugía clínica.jpeg",
+      "camera": {
+        "position": [
+          -26.64,
+          8.3,
+          62.92
+        ],
+        "target": [
+          -20.4,
+          7.03,
+          31.33
+        ]
+      },
+      "highlight": {
+        "position": [
+          -16.95,
+          0.57,
+          23.46
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "recepci-n-de-rayos-x",
+      "name": "Recepción de Rayos X",
+      "image": "images/aulas/Recepción de Rayos X .jpeg",
+      "camera": {
+        "position": [
+          0,
+          50,
+          100
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "highlight": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "sala-de-pruebas",
+      "name": "Sala de Pruebas",
+      "image": "images/aulas/Sala de pruebas.jpeg",
+      "camera": {
+        "position": [
+          -63.55,
+          32.45,
+          80.99
+        ],
+        "target": [
+          -64.31,
+          16.64,
+          84.73
+        ]
+      },
+      "highlight": {
+        "position": [
+          -68.81,
+          0.23,
+          91.19
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "salida-univo",
+      "name": "Salida UNIVO",
+      "image": null,
+      "camera": {
+        "position": [
+          149.82,
+          32.91,
+          -127.01
+        ],
+        "target": [
+          179.93,
+          22.65,
+          -113.64
+        ]
+      },
+      "highlight": {
+        "position": [
+          222.37,
+          0.15,
+          -100.81
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "sal-n-moea",
+      "name": "Salón MOEA",
+      "image": "images/aulas/Salón MOEA .jpeg",
+      "camera": {
+        "position": [
+          -88.74,
+          42.41,
+          94.39
+        ],
+        "target": [
+          -80.36,
+          30.11,
+          97.37
+        ]
+      },
+      "highlight": {
+        "position": [
+          -66.46,
+          0.23,
+          99.01
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "sal-n-vip",
+      "name": "Salón VIP",
+      "image": "images/aulas/Salon VIP .jpeg",
+      "camera": {
+        "position": [
+          -41.97,
+          2.24,
+          125.6
+        ],
+        "target": [
+          -34.93,
+          -1.1,
+          105.69
+        ]
+      },
+      "highlight": {
+        "position": [
+          -37.36,
+          0.3,
+          111.31
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "univo-ptica",
+      "name": "UNIVO Óptica",
+      "image": "images/aulas/UNIVO Optica.jpeg",
+      "camera": {
+        "position": [
+          -11.13,
+          14.56,
+          56.28
+        ],
+        "target": [
+          -2.24,
+          0.49,
+          28.69
+        ]
+      },
+      "highlight": {
+        "position": [
+          -3.7,
+          0.28,
+          27.52
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "vestidores-de-zona-de-canchas",
+      "name": "Vestidores de zona de canchas",
+      "image": "images/aulas/Vestidores de mh.jpeg",
+      "camera": {
+        "position": [
+          6.78,
+          33.81,
+          -211.59
+        ],
+        "target": [
+          -8.38,
+          8.31,
+          -241.82
+        ]
+      },
+      "highlight": {
+        "position": [
+          -18.62,
+          3.78,
+          -252.47
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "zona-principal-de-canchas",
+      "name": "Zona principal de canchas",
+      "image": null,
+      "camera": {
+        "position": [
+          11.94,
+          109.59,
+          -63.89
+        ],
+        "target": [
+          -12.9,
+          -11.28,
+          -226.61
+        ]
+      },
+      "highlight": {
+        "position": [
+          19.69,
+          3.81,
+          -193.64
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "rea-de-comunicaciones",
+      "name": "Área de Comunicaciones",
+      "image": "images/aulas/Área de comunicaciones.jpeg",
+      "camera": {
+        "position": [
+          -118.15,
+          8.17,
+          35.32
+        ],
+        "target": [
+          -136.88,
+          -10.91,
+          98.25
+        ]
+      },
+      "highlight": {
+        "position": [
+          -124.42,
+          1.33,
+          50.54
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    }
+  ]
+}

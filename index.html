@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UNIVO 3D - Campus Interactivo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <!-- Canvas 3D -->
+  <div id="canvas-container"></div>
+
+  <!-- Pantalla de carga -->
+  <div id="loader" class="loader-overlay">
+    <div class="loader-box">
+      <div class="univo-badge">UNIVO 3D</div>
+      <div class="spinner"></div>
+      <p id="loader-status">Cargando modelo del campus...</p>
+      <div class="progress-bar-container">
+        <div id="loader-progress" class="progress-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Barra superior minimalista -->
+  <header class="top-nav">
+    <div class="nav-brand">
+      <span class="brand-univo">UNIVO</span>
+      <span class="brand-sub">Campus 3D</span>
+    </div>
+
+    <!-- Menú desplegable principal de aulas -->
+    <div class="selector-wrapper">
+      <select id="location-select" class="location-dropdown" aria-label="Seleccionar aula o sector">
+        <option value="">📍 Seleccionar aula o zona...</option>
+      </select>
+    </div>
+
+    <div class="nav-actions">
+      <button id="btn-reset-view" class="action-btn" title="Restablecer vista general">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+          <path d="M3 3v5h5"/>
+        </svg>
+        <span class="btn-text">Vista General</span>
+      </button>
+
+      <!-- Botón de calibrador oculto para modo visitante (accesible con tecla 'E') -->
+      <button id="btn-editor-toggle" class="action-btn editor-toggle hidden" style="display: none;" title="Modo calibrador de ubicaciones">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 20h9"/>
+          <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+        </svg>
+        <span class="btn-text">Calibrador</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Tarjeta flotante de información del aula/zona seleccionada -->
+  <aside id="info-modal" class="info-card hidden">
+    <button id="btn-close-modal" class="close-card-btn" aria-label="Cerrar">&times;</button>
+    
+    <div class="card-header">
+      <span class="card-badge">ZONA DETECTADA</span>
+      <h2 id="modal-title" class="card-title">Nombre del Aula</h2>
+    </div>
+
+    <div class="card-photo-wrapper">
+      <img id="modal-photo" src="" alt="Fotografía del aula" class="card-photo hidden">
+      <div id="modal-no-photo" class="card-no-photo hidden">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect width="18" height="18" x="3" y="3" rx="2" ry="2"/>
+          <circle cx="9" cy="9" r="2"/>
+          <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+        </svg>
+        <p>Fotografía pendiente de asignación</p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Panel de Calibración / Modo Editor -->
+  <section id="editor-panel" class="editor-drawer hidden">
+    <div class="editor-header">
+      <h3>🛠️ Calibrador de Ubicaciones</h3>
+      <button id="btn-close-editor" class="close-card-btn">&times;</button>
+    </div>
+    <div class="editor-body">
+      <p class="editor-hint">Navega la cámara hasta la vista deseada y haz clic en la puerta del aula en el modelo 3D para posicionar el marcador.</p>
+      
+      <div class="editor-field">
+        <label for="editor-loc-select">Aula activa a calibrar:</label>
+        <select id="editor-loc-select" class="location-dropdown"></select>
+      </div>
+
+      <div class="editor-coordinates">
+        <div><strong>Cámara actual:</strong> <span id="cam-coords-info">X: 0, Y: 0, Z: 0</span></div>
+        <div><strong>Objetivo (LookAt):</strong> <span id="target-coords-info">X: 0, Y: 0, Z: 0</span></div>
+        <div><strong>Marcador Raycast:</strong> <span id="marker-coords-info">Haz clic sobre el modelo</span></div>
+      </div>
+
+      <div class="editor-actions">
+        <button id="btn-save-current-loc" class="primary-btn">Asignar Vista Actual a esta Aula</button>
+        <button id="btn-export-json" class="secondary-btn">Descargar ubicaciones.json actualizado</button>
+      </div>
+    </div>
+  </section>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
