@@ -506,12 +506,12 @@ function initEventListeners() {
         });
 
         if (res.ok) {
-          alert(`✅ ¡Guardado en disco! La posición y vista del aula "${loc.name}" ya quedaron registradas.`);
+          alert(`¡Guardado en disco! La posición y vista del aula "${loc.name}" ya quedaron registradas.`);
         } else {
-          alert(`✅ ¡Vista asignada en memoria para "${loc.name}"! Usa "Descargar JSON" para respaldar.`);
+          alert(`¡Vista asignada en memoria para "${loc.name}"! Usa "Descargar JSON" para respaldar.`);
         }
       } catch (e) {
-        alert(`✅ ¡Vista asignada en memoria para "${loc.name}"!`);
+        alert(`¡Vista asignada en memoria para "${loc.name}"!`);
       }
     }
   });

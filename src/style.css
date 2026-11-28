@@ -272,3 +272,38 @@ button { cursor: pointer; }
   .location-search { width: 100%; flex: 1 1 100%; }
   .selector-wrapper .location-dropdown { flex: 1 1 100%; }
 }
+
+/* Guía corta de navegación (POE) */
+.guia-launch {
+  background: #f1f5f7;
+  color: var(--univo-blue);
+  border-color: var(--border);
+}
+.guia-launch:hover { background: #e6edf1; }
+
+.guia-panel {
+  position: fixed;
+  right: 18px;
+  bottom: 64px;
+  z-index: 50;
+  width: min(330px, calc(100vw - 28px));
+  padding: 20px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 12px 30px #102b4a25;
+}
+.guia-panel.hidden { display: none; }
+.guia-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.guia-step { font-size: 11px; font-weight: 700; color: #7e6729; }
+.guia-close { border: 0; background: transparent; color: var(--text-muted); font-size: 20px; padding: 2px 8px; }
+.guia-title { font-size: 18px; color: var(--univo-blue); margin: 12px 0 7px; }
+.guia-description { font-size: 13px; line-height: 1.6; color: var(--text-muted); }
+.guia-next { margin-top: 17px; width: 100%; }
+.guia-highlight { outline: 3px solid var(--univo-accent) !important; outline-offset: 3px; }
+body.guia-open .controls-hint { display: none; }
+
+@media (max-width: 700px) {
+  .guia-panel { right: 12px; bottom: 12px; }
+  .guia-launch { min-width: 38px; }
+}
