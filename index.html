@@ -77,7 +77,8 @@
     </div>
 
     <div class="card-photo-wrapper">
-      <img id="modal-photo" src="" alt="Fotografía del aula" class="card-photo hidden">
+      <img id="modal-photo" alt="Fotografía del lugar" class="card-photo hidden">
+      <button id="btn-photo-zoom" class="photo-zoom hidden" type="button" aria-label="Ampliar fotografía">Ampliar ↗</button>
       <div id="modal-no-photo" class="card-no-photo hidden">
         <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
           <rect width="18" height="18" x="3" y="3" rx="2" ry="2"/>
@@ -87,7 +88,17 @@
         <p>Fotografía pendiente de asignación</p>
       </div>
     </div>
+    <p id="photo-note" class="photo-note hidden">Fotografía del campus · Puedes ampliarla</p>
   </aside>
+
+  <!-- Fotografía grande, sin librerías adicionales -->
+  <dialog id="photo-dialog" class="photo-dialog" aria-label="Ver fotografía del campus">
+    <div class="photo-dialog-top">
+      <strong id="photo-dialog-title"></strong>
+      <button id="btn-close-photo" class="photo-dialog-close" type="button" aria-label="Cerrar fotografía">×</button>
+    </div>
+    <img id="photo-dialog-image" alt="">
+  </dialog>
 
   <!-- Panel de Calibración / Modo Editor -->
   <section id="editor-panel" class="editor-drawer hidden">

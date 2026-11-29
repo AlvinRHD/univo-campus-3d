@@ -5,7 +5,7 @@
     {
       "id": "area-de-pisina",
       "name": "Area de Pisina",
-      "image": null,
+      "image": "images/aulas/Zonas extra/C-U5.png",
       "camera": {
         "position": [
           32.5,
@@ -397,7 +397,7 @@
     {
       "id": "aula-25",
       "name": "Aula #25",
-      "image": null,
+      "image": "images/aulas/aula25.jpg",
       "camera": {
         "position": [
           -0.69,
@@ -509,7 +509,7 @@
     {
       "id": "aula-29",
       "name": "Aula #29",
-      "image": null,
+      "image": "images/aulas/aula29.jpg",
       "camera": {
         "position": [
           83.79,
@@ -1041,7 +1041,7 @@
     {
       "id": "cafet-n-central",
       "name": "Cafetín Central",
-      "image": null,
+      "image": "images/aulas/cafetin.jpg",
       "camera": {
         "position": [
           25.2,
@@ -1069,7 +1069,7 @@
     {
       "id": "cancha-de-zona-de-pisina",
       "name": "Cancha de zona de Pisina",
-      "image": null,
+      "image": "images/aulas/cancha-piscina.jpg",
       "camera": {
         "position": [
           46.92,
@@ -1405,7 +1405,7 @@
     {
       "id": "entrada-principal-univo",
       "name": "Entrada Principal UNIVO",
-      "image": null,
+      "image": "images/aulas/Zonas extra/C-8.jpg",
       "camera": {
         "position": [
           -199.64,
@@ -1797,7 +1797,7 @@
     {
       "id": "laboratorio-de-microanatom-a",
       "name": "Laboratorio de Microanatomía",
-      "image": "images/aulas/Laboratorio de microanatomia 2 .jpeg",
+      "image": "images/aulas/Laboratorio de microanatomia .jpeg",
       "camera": {
         "position": [
           -18.32,
@@ -2301,7 +2301,7 @@
     {
       "id": "zona-principal-de-canchas",
       "name": "Zona principal de canchas",
-      "image": null,
+      "image": "images/aulas/Zonas extra/IMG-20261105-WA0198.jpg",
       "camera": {
         "position": [
           11.94,

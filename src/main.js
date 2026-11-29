@@ -59,6 +59,12 @@ const modalTitle = document.getElementById('modal-title');
 const modalPhoto = document.getElementById('modal-photo');
 const modalNoPhoto = document.getElementById('modal-no-photo');
 const btnCloseModal = document.getElementById('btn-close-modal');
+const btnPhotoZoom = document.getElementById('btn-photo-zoom');
+const photoNote = document.getElementById('photo-note');
+const photoDialog = document.getElementById('photo-dialog');
+const photoDialogImage = document.getElementById('photo-dialog-image');
+const photoDialogTitle = document.getElementById('photo-dialog-title');
+const btnClosePhoto = document.getElementById('btn-close-photo');
 
 // Editor Elements
 const editorPanel = document.getElementById('editor-panel');
@@ -355,25 +361,27 @@ function flyToLocation(loc) {
 function displayInfoModal(loc) {
   modalTitle.textContent = loc.name;
   modalPhoto.alt = `Fotografía de ${loc.name}`;
+  modalPhoto.classList.add('hidden');
+  modalNoPhoto.classList.remove('hidden');
+  btnPhotoZoom.classList.add('hidden');
+  photoNote.classList.add('hidden');
+  modalPhoto.removeAttribute('src');
 
   if (loc.image) {
-    // Codificar cada segmento para que caracteres como '#' y espacios no rompan la URL
-    const encodedPath = loc.image
-      .split('/')
-      .map((seg) => encodeURIComponent(seg))
-      .join('/');
+    const imagePath = loc.image.split('/').map(encodeURIComponent).join('/');
+    modalPhoto.onload = () => {
+      modalPhoto.classList.remove('hidden');
+      modalNoPhoto.classList.add('hidden');
+      btnPhotoZoom.classList.remove('hidden');
+      photoNote.classList.remove('hidden');
+    };
     modalPhoto.onerror = () => {
       modalPhoto.classList.add('hidden');
       modalNoPhoto.classList.remove('hidden');
+      btnPhotoZoom.classList.add('hidden');
+      photoNote.classList.add('hidden');
     };
-    modalPhoto.src = `/${encodedPath}`;
-    modalPhoto.classList.remove('hidden');
-    modalNoPhoto.classList.add('hidden');
-  } else {
-    // Si no tiene foto, dejamos el contenedor limpio sin imagen
-    modalPhoto.removeAttribute('src');
-    modalPhoto.classList.add('hidden');
-    modalNoPhoto.classList.remove('hidden');
+    modalPhoto.src = `/${imagePath}`;
   }
 
   infoModal.classList.remove('hidden');
@@ -381,6 +389,7 @@ function displayInfoModal(loc) {
 
 // Cerrar tarjeta
 function closeModal() {
+  if (photoDialog.open) photoDialog.close();
   infoModal.classList.add('hidden');
   highlightMarker.visible = false;
   currentLocation = null;
@@ -431,6 +440,20 @@ function initEventListeners() {
 
   // Botón cerrar tarjeta
   btnCloseModal.addEventListener('click', closeModal);
+
+  // Abrir la misma foto en grande, sin cargar otra imagen.
+  modalPhoto.addEventListener('click', () => btnPhotoZoom.click());
+  btnPhotoZoom.addEventListener('click', () => {
+    if (!modalPhoto.naturalWidth) return;
+    photoDialogImage.src = modalPhoto.src;
+    photoDialogImage.alt = modalPhoto.alt;
+    photoDialogTitle.textContent = modalTitle.textContent;
+    photoDialog.showModal();
+  });
+  btnClosePhoto.addEventListener('click', () => photoDialog.close());
+  photoDialog.addEventListener('click', (event) => {
+    if (event.target === photoDialog) photoDialog.close();
+  });
 
   // Botón restablecer vista
   btnResetView.addEventListener('click', resetToOverview);
