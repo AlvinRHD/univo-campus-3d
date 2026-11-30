@@ -3,8 +3,8 @@
   "total": 84,
   "locations": [
     {
-      "id": "area-de-pisina",
-      "name": "Area de Pisina",
+      "id": "area-de-piscina",
+      "name": "Area de piscina",
       "image": "images/aulas/Zonas extra/C-U5.png",
       "camera": {
         "position": [
@@ -33,7 +33,7 @@
     {
       "id": "area-de-reciclaje",
       "name": "Area de reciclaje",
-      "image": null,
+      "image": "images/aulas/areareciclaje.jpg",
       "camera": {
         "position": [
           -37.19,
@@ -61,7 +61,7 @@
     {
       "id": "area-de-sembradillo",
       "name": "Area de sembradillo",
-      "image": null,
+      "image": "images/aulas/sembradillo.jpeg",
       "camera": {
         "position": [
           -4.29,
@@ -145,7 +145,7 @@
     {
       "id": "aula-10",
       "name": "Aula #10",
-      "image": "images/aulas/Aula #10.jpeg",
+      "image": "images/aulas/Aula10.jpeg",
       "camera": {
         "position": [
           -125.98,
@@ -173,7 +173,7 @@
     {
       "id": "aula-11",
       "name": "Aula #11",
-      "image": "images/aulas/Aula #11.jpeg",
+      "image": "images/aulas/Aula11.jpeg",
       "camera": {
         "position": [
           -133.85,
@@ -201,7 +201,7 @@
     {
       "id": "aula-12",
       "name": "Aula #12",
-      "image": "images/aulas/AUla #12.jpeg",
+      "image": "images/aulas/Aula12.jpeg",
       "camera": {
         "position": [
           -143.1,
@@ -229,7 +229,7 @@
     {
       "id": "aula-13",
       "name": "Aula #13",
-      "image": "images/aulas/Aula #13.jpeg",
+      "image": "images/aulas/Aula13.jpeg",
       "camera": {
         "position": [
           -151.6,
@@ -257,7 +257,7 @@
     {
       "id": "aula-14",
       "name": "Aula #14",
-      "image": "images/aulas/Aula #14.jpeg",
+      "image": "images/aulas/Aula14.jpeg",
       "camera": {
         "position": [
           -160.9,
@@ -285,7 +285,7 @@
     {
       "id": "aula-19",
       "name": "Aula #19",
-      "image": "images/aulas/Aula #19.jpeg",
+      "image": "images/aulas/Aula19.jpeg",
       "camera": {
         "position": [
           -86.37,
@@ -313,7 +313,7 @@
     {
       "id": "aula-20",
       "name": "Aula #20",
-      "image": "images/aulas/Aula #20.jpeg",
+      "image": "images/aulas/Aula20.jpeg",
       "camera": {
         "position": [
           -85.28,
@@ -341,7 +341,7 @@
     {
       "id": "aula-21",
       "name": "Aula #21",
-      "image": "images/aulas/Aula #21 .jpeg",
+      "image": "images/aulas/Aula21.jpeg",
       "camera": {
         "position": [
           -79.57,
@@ -369,7 +369,7 @@
     {
       "id": "aula-22",
       "name": "Aula #22",
-      "image": "images/aulas/Aula # 22 .jpeg",
+      "image": "images/aulas/Aula22.jpeg",
       "camera": {
         "position": [
           -60.94,
@@ -397,7 +397,7 @@
     {
       "id": "aula-25",
       "name": "Aula #25",
-      "image": "images/aulas/aula25.jpg",
+      "image": "images/aulas/Aula25.jpg",
       "camera": {
         "position": [
           -0.69,
@@ -425,7 +425,7 @@
     {
       "id": "aula-26",
       "name": "Aula #26",
-      "image": null,
+      "image": "images/aulas/Aula37general.jpeg",
       "camera": {
         "position": [
           -0.69,
@@ -453,7 +453,7 @@
     {
       "id": "aula-27",
       "name": "Aula #27",
-      "image": null,
+      "image": "images/aulas/Aula37general.jpeg",
       "camera": {
         "position": [
           -0.69,
@@ -481,7 +481,7 @@
     {
       "id": "aula-28",
       "name": "Aula #28",
-      "image": null,
+      "image": "images/aulas/Aula37general.jpeg",
       "camera": {
         "position": [
           -0.69,
@@ -509,7 +509,7 @@
     {
       "id": "aula-29",
       "name": "Aula #29",
-      "image": "images/aulas/aula29.jpg",
+      "image": "images/aulas/Aula29.jpg",
       "camera": {
         "position": [
           83.79,
@@ -537,7 +537,7 @@
     {
       "id": "aula-30",
       "name": "Aula #30",
-      "image": null,
+      "image": "images/aulas/Aula37general.jpeg",
       "camera": {
         "position": [
           83.79,
@@ -565,7 +565,7 @@
     {
       "id": "aula-31",
       "name": "Aula #31",
-      "image": null,
+      "image": "images/aulas/Aula37general.jpeg",
       "camera": {
         "position": [
           83.79,
@@ -593,7 +593,7 @@
     {
       "id": "aula-32",
       "name": "Aula #32",
-      "image": null,
+      "image": "images/aulas/Aula37general.jpeg",
       "camera": {
         "position": [
           83.79,
@@ -621,7 +621,7 @@
     {
       "id": "aula-33",
       "name": "Aula #33",
-      "image": null,
+      "image": "images/aulas/Aula37general.jpeg",
       "camera": {
         "position": [
           83.79,
@@ -649,7 +649,7 @@
     {
       "id": "aula-34",
       "name": "Aula #34",
-      "image": null,
+      "image": "images/aulas/Aula37general.jpeg",
       "camera": {
         "position": [
           -4.02,
@@ -677,7 +677,7 @@
     {
       "id": "aula-35",
       "name": "Aula #35",
-      "image": null,
+      "image": "images/aulas/Aula37general.jpeg",
       "camera": {
         "position": [
           -4.02,
@@ -705,7 +705,7 @@
     {
       "id": "aula-36",
       "name": "Aula #36",
-      "image": null,
+      "image": "images/aulas/Aula37general.jpeg",
       "camera": {
         "position": [
           -3.93,
@@ -733,7 +733,7 @@
     {
       "id": "aula-37",
       "name": "Aula #37",
-      "image": "images/aulas/Edificio de biblioteca Aula #37 .jpeg",
+      "image": "images/aulas/Aula37general.jpeg",
       "camera": {
         "position": [
           -3.93,
@@ -761,7 +761,7 @@
     {
       "id": "aula-38",
       "name": "Aula #38",
-      "image": null,
+      "image": "images/aulas/Aula37general.jpeg",
       "camera": {
         "position": [
           75.44,
@@ -789,7 +789,7 @@
     {
       "id": "aula-39",
       "name": "Aula #39",
-      "image": null,
+      "image": "images/aulas/Aula37general.jpeg",
       "camera": {
         "position": [
           75.44,
@@ -817,7 +817,7 @@
     {
       "id": "aula-40",
       "name": "Aula #40",
-      "image": null,
+      "image": "images/aulas/Aula37general.jpeg",
       "camera": {
         "position": [
           72.29,
@@ -845,7 +845,7 @@
     {
       "id": "aula-41",
       "name": "Aula #41",
-      "image": null,
+      "image": "images/aulas/Aula37general.jpeg",
       "camera": {
         "position": [
           72.16,
@@ -873,7 +873,7 @@
     {
       "id": "aula-42",
       "name": "Aula #42",
-      "image": null,
+      "image": "images/aulas/Aula37general.jpeg",
       "camera": {
         "position": [
           72.16,
@@ -901,7 +901,7 @@
     {
       "id": "aula-9",
       "name": "Aula #9",
-      "image": "images/aulas/Aula #9 .jpeg",
+      "image": "images/aulas/Aula9.jpeg",
       "camera": {
         "position": [
           -96.16,
@@ -928,8 +928,8 @@
     },
     {
       "id": "aula-5",
-      "name": "Aula 5",
-      "image": "images/aulas/Aula 5, misma direccion.jpeg",
+      "name": "Aula #5",
+      "image": "images/aulas/Aula5.jpeg",
       "camera": {
         "position": [
           -33.73,
@@ -956,8 +956,8 @@
     },
     {
       "id": "aula-8-cdt-3",
-      "name": "Aula 8 / CDT-3",
-      "image": "images/aulas/AULA 8 CDT3 .jpeg",
+      "name": "Aula #8 / CDT-3",
+      "image": "images/aulas/AULA8CDT3.jpeg.jpeg",
       "camera": {
         "position": [
           -43.18,
@@ -985,7 +985,7 @@
     {
       "id": "banos-cafetin",
       "name": "Baños cafetín",
-      "image": "images/aulas/Baños.jpeg",
+      "image": "images/aulas/banoscafetin.jpeg",
       "camera": {
         "position": [
           -2.43,
@@ -1012,8 +1012,8 @@
     },
     {
       "id": "banos-de-nave-principal",
-      "name": "Baños de nave principal",
-      "image": null,
+      "name": "Baños de entrada principal",
+      "image": "images/aulas/banosentrada.jpeg",
       "camera": {
         "position": [
           -62.12,
@@ -1067,8 +1067,8 @@
       }
     },
     {
-      "id": "cancha-de-zona-de-pisina",
-      "name": "Cancha de zona de Pisina",
+      "id": "cancha-de-zona-de-piscina",
+      "name": "Cancha de zona de piscina",
       "image": "images/aulas/cancha-piscina.jpg",
       "camera": {
         "position": [
@@ -1097,7 +1097,7 @@
     {
       "id": "centro-de-orientacion-de-carrera-coc",
       "name": "Centro de Orientacion de Carrera (COC)",
-      "image": null,
+      "image": "images/aulas/COC.jpeg",
       "camera": {
         "position": [
           -71.78,
@@ -1125,7 +1125,7 @@
     {
       "id": "centro-de-tecnolog-a-7",
       "name": "Centro de Tecnología #7",
-      "image": "images/aulas/Centro de tecnología #7 .jpeg",
+      "image": "images/aulas/AULA7CDT7.jpeg",
       "camera": {
         "position": [
           -86.61,
@@ -1153,7 +1153,7 @@
     {
       "id": "cl-nica-m-dica-social",
       "name": "Clínica Médica / Social",
-      "image": "images/aulas/Clínica medica.jpeg",
+      "image": "images/aulas/clinicamedica.jpeg",
       "camera": {
         "position": [
           -74.69,
@@ -1181,7 +1181,7 @@
     {
       "id": "coordinaci-n-de-centros-de-tecnolog-a-cdt-2",
       "name": "Coordinación de Centros de Tecnología (CDT-2)",
-      "image": "images/aulas/Cordinacion de centros de tecnologia.jpeg",
+      "image": "images/aulas/Cordinaciondecentrosdetecnologia.jpeg",
       "camera": {
         "position": [
           -67.53,
@@ -1236,8 +1236,8 @@
     },
     {
       "id": "c-mara-de-gissel",
-      "name": "Cámara de Gissel",
-      "image": "images/aulas/Cámara de Gissel .jpeg",
+      "name": "Cámara de Gessel",
+      "image": "images/aulas/camaradegessel.jpeg",
       "camera": {
         "position": [
           -137.17,
@@ -1265,7 +1265,7 @@
     {
       "id": "direcci-n-de-investigaci-n",
       "name": "Dirección de Investigación",
-      "image": null,
+      "image": "images/aulas/direcciondeinvestigacion.jpeg",
       "camera": {
         "position": [
           -71.78,
@@ -1349,7 +1349,7 @@
     {
       "id": "edificio-de-ingenier-a-el-ctrica",
       "name": "Edificio de Ingeniería Eléctrica",
-      "image": null,
+      "image": "images/aulas/edificioingenieriaelectrica.jpg",
       "camera": {
         "position": [
           17.34,
@@ -1377,7 +1377,7 @@
     {
       "id": "edificio-de-laboratorio-de-aguas",
       "name": "Edificio de Laboratorio de Aguas",
-      "image": null,
+      "image": "images/aulas/edificiodeaguas.jpg",
       "camera": {
         "position": [
           -117.17,
@@ -1741,7 +1741,7 @@
     {
       "id": "laboratorio-de-macroanatomia-2",
       "name": "Laboratorio De Macroanatomia 2",
-      "image": null,
+      "image": "images/aulas/Laboratoriodemacroanatomia.jpeg",
       "camera": {
         "position": [
           -25.61,
@@ -1825,7 +1825,7 @@
     {
       "id": "laboratorio-de-microanatom-a-2",
       "name": "Laboratorio de Microanatomía 2",
-      "image": "images/aulas/Laboratorio de microanatomia 2 .jpeg",
+      "image": "images/aulas/Laboratoriodemicroanatomia2.jpeg",
       "camera": {
         "position": [
           -18.3,
@@ -1881,7 +1881,7 @@
     {
       "id": "laboratorio-de-realidad-virtual",
       "name": "Laboratorio de Realidad Virtual",
-      "image": null,
+      "image": "images/aulas/centrorealidadvirtual.jpg",
       "camera": {
         "position": [
           43.71,
@@ -1937,7 +1937,7 @@
     {
       "id": "laboratorio-de-simulaci-n-de-pr-cticas-1",
       "name": "Laboratorio de Simulación de Prácticas #1",
-      "image": "images/aulas/Laboratorio simulación de prácticas #1.jpeg",
+      "image": "images/aulas/laboratoriodesimulacionpracticas1.jpeg",
       "camera": {
         "position": [
           -107.5,
@@ -1965,7 +1965,7 @@
     {
       "id": "laboratorio-de-simulaci-n-de-pr-cticas-2",
       "name": "Laboratorio de Simulación de Prácticas #2",
-      "image": "images/aulas/Laboratorio de simulación de prácticas # 2 .jpeg",
+      "image": "images/aulas/laboratoriodesimulacionpracticas2.jpeg",
       "camera": {
         "position": [
           -107.5,
@@ -2161,7 +2161,7 @@
     {
       "id": "salida-univo",
       "name": "Salida UNIVO",
-      "image": null,
+      "image": "images/aulas/salidau.jpg",
       "camera": {
         "position": [
           149.82,
@@ -2273,7 +2273,7 @@
     {
       "id": "vestidores-de-zona-de-canchas",
       "name": "Vestidores de zona de canchas",
-      "image": "images/aulas/Vestidores de mh.jpeg",
+      "image": "images/aulas/vestidoreszonacancha.jpg",
       "camera": {
         "position": [
           6.78,
