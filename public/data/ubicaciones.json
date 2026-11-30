@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total": 84,
+  "total": 85,
   "locations": [
     {
       "id": "area-de-piscina",
@@ -2347,6 +2347,34 @@
           -124.42,
           1.33,
           50.54
+        ],
+        "size": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "cds1-aula",
+      "name": "Centro de desarrollo de software 1 (CDS1) Aula",
+      "image": "images/aulas/cds1.jpeg",
+      "camera": {
+        "position": [
+          -78.6,
+          26.22,
+          75.61
+        ],
+        "target": [
+          -82.52,
+          2.78,
+          86.91
+        ]
+      },
+      "highlight": {
+        "position": [
+          -82.27,
+          1.38,
+          86.87
         ],
         "size": [
           2,
