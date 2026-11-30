@@ -2103,26 +2103,26 @@
       }
     },
     {
-      "id": "recepci-n-de-rayos-x",
-      "name": "Recepción de Rayos X",
-      "image": "images/aulas/Recepción de Rayos X .jpeg",
+      "id": "Biblioteca-univo",
+      "name": "Biblioteca UNIVO",
+      "image": "images/aulas/biblioteca.jpg",
       "camera": {
         "position": [
-          0,
-          50,
-          100
+          9.05,
+          9.45,
+          106.08
         ],
         "target": [
-          0,
-          0,
-          0
+          32.01,
+          1.44,
+          116.16
         ]
       },
       "highlight": {
         "position": [
-          0,
-          0,
-          0
+          32.99,
+          0.24,
+          117.97
         ],
         "size": [
           2,
