@@ -1912,21 +1912,21 @@
       "image": "images/aulas/Laboratorio de simulación de práctica centro quirúrgico.jpeg",
       "camera": {
         "position": [
-          0,
-          50,
-          100
+          -56.49,
+          24.14,
+          92.94
         ],
         "target": [
-          0,
-          0,
-          0
+          -108.13,
+          1.43,
+          76.31
         ]
       },
       "highlight": {
         "position": [
-          0,
-          0,
-          0
+          -108.63,
+          1.16,
+          76.94
         ],
         "size": [
           2,
