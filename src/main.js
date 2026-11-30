@@ -9,7 +9,7 @@ let sunLight = null;
 
 // Ajustes sencillos de rendimiento. Se pueden cambiar más adelante.
 const ENABLE_SHADOWS = false;
-const MAX_PIXEL_RATIO = 1.5;
+const MAX_PIXEL_RATIO = 1;
 let locationsData = [];
 let currentLocation = null;
 let initialView = {

@@ -957,7 +957,7 @@
     {
       "id": "aula-8-cdt-3",
       "name": "Aula #8 / CDT-3",
-      "image": "images/aulas/AULA8CDT3.jpeg.jpeg",
+      "image": "images/aulas/AULA8CDT3.jpeg",
       "camera": {
         "position": [
           -43.18,
@@ -985,7 +985,7 @@
     {
       "id": "banos-cafetin",
       "name": "Baños cafetín",
-      "image": "images/aulas/banoscafetin.jpeg",
+      "image": "images/aulas/banoscafetin.jpg",
       "camera": {
         "position": [
           -2.43,
@@ -1769,7 +1769,7 @@
     {
       "id": "laboratorio-de-macroanatom-a",
       "name": "Laboratorio de Macroanatomía",
-      "image": "images/aulas/Laboratorio de macroanatomia .jpeg",
+      "image": "images/aulas/Laboratoriodemacroanatomia.jpeg",
       "camera": {
         "position": [
           -25.61,
